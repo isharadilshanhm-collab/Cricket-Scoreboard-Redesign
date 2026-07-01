@@ -1,0 +1,37 @@
+* { box-sizing: border-box; margin: 0; padding: 0; } 
+ 
+body { 
+  font-family: Lucidia Console, sans-serif; 
+  background: linear-gradient(135deg, #c04900, #ffb300); 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  min-height: 100vh; 
+  color: #000000; 
+} 
+ 
+.box { 
+  text-align: center; 
+  padding: 120px; 
+  background-size: cover;
+  background-image:(avurudu.jpg;) 
+  background-position: fit;
+  border-radius: 20px;
+}
+.timer { 
+  display: flex; 
+  justify-content: center;
+  margin-bottom: 20px; 
+  gap: 16px;
+} 
+ 
+.unit { 
+  background: rgba(219, 150, 0, 0.5); 
+  border-radius: 12px; 
+  padding: 16px 20px; 
+  min-width: 80px; 
+} 
+.unit span { font-size: 40px; font-weight: bold; display: block; } 
+.unit small { font-size: 12px; text-transform: uppercase; } 
+ 
+#message { margin-top: 20px; font-size: 20px; font-weight: bold; }
